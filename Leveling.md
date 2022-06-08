@@ -6,7 +6,13 @@
 | level 100 | 100000 axp |
 | level 200 | 1000000 axp |
 | level 300 | 10000000 axp |
-| level x | log(x/10000) * 100 axp |
+| level log(x/10000) * 100 | x axp |
+| level x | 10 ^ (x/100) * 10000 axp |
+
+| Rank | Level | axp |
+| --- | --- | --- |
+| novice | 0 | 10000 axp |
+| member | 50 | 31623 axp |
 
 | Name | Reward |
 | --- | --- |

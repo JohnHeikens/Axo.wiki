@@ -16,8 +16,8 @@
 
 | Name | Reward |
 | --- | --- |
-| sending a chat message | 10 axp |
 | winning a Skywars game | 1000 axp |
-| killing a player in Skywars | 200 axp |
 | Voting for our server on a voting site | 200-1000 axp |
+| killing a player in Skywars | 200 axp |
+| sending a chat message | 10 axp |
 

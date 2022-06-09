@@ -21,4 +21,4 @@
 | killing a player in Skywars | 200 axp |
 | sending a chat message | 10 axp |
 
-to show someones axp, do /showaxp <playername>.
+to show someones axp, do /showaxp \<playername\>.

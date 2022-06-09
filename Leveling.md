@@ -19,6 +19,7 @@
 | winning a Skywars game | 1000 axp |
 | Voting for our server on a voting site | 200-1000 axp |
 | killing a player in Skywars | 200 axp |
+| completing any advancement | 100 axp |
 | sending a chat message | 10 axp |
 
 to show someones axp, do /showaxp \<playername\>.
